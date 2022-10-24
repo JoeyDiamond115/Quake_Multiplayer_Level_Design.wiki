@@ -6,4 +6,5 @@ Being an abandoned paintball course located deep within a forest, Wooded contain
 
 ## Inspirations
 Call of Duty: Black Ops 1 - [Jungle](https://callofduty.fandom.com/wiki/Jungle_(Black_Ops))  
-Call of Duty: Black Ops 2 - [Rush](https://callofduty.fandom.com/wiki/Rush)
+Call of Duty: Black Ops 2 - [Rush](https://callofduty.fandom.com/wiki/Rush)  
+Quake Texture Wad - [Quake101](https://www.quaddicted.com/files/wads/quakewad.zip_quake101.wad.jpg)
