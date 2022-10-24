@@ -1,1 +1,10 @@
-Wooded is a competitive multiplayer Quake map for two to four players. It's designed to be played for Free-for-All/Deathmatch.
+# Overview & Theme
+**What is the project?**
+- Wooded is a deathmatch (free-for-all) map for Quake, designed to hold two to four players.
+
+**Setting & Theme**
+- Being an abandoned paintball course located deep within a forest, Wooded contains themes such as warfare, nature, and isolation. In real life, I like the outdoors. In video games, I like exploring/discovering hidden treasures. For this map, I tried combining those two ideas, having it set within some forgotten structure in the woods. I also thought contrasting a peaceful forest with a fast-paced firefight would be interesting.
+
+**Inspirations**
+- Call of Duty: Black Ops 1 - [Jungle](https://callofduty.fandom.com/wiki/Jungle_(Black_Ops))
+- Call of Duty: Black Ops 2 - [Rush](https://callofduty.fandom.com/wiki/Rush)
