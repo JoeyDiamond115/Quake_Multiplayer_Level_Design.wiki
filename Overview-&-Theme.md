@@ -1,4 +1,4 @@
-## What is the project?
+## What Is It?
 Wooded is a deathmatch (free-for-all) map for Quake, designed to hold two to four players.
 
 ## Setting & Theme
@@ -11,4 +11,4 @@ Quake Texture Wad - [Quake101](https://www.quaddicted.com/files/wads/quakewad.zi
 ![Quake101 Wad](https://github.com/JoeyDiamond115/Quake_Multiplayer_Level_Design/blob/main/Images/Quake%20Texture%20Wad.png)
 
 ## Gameplay Goals
-With small corridors and looping pathways, this map is designed to encourage close-quarters combat. Inspired by the layout of a paintball arena, Wooded has a mixture of long and short sightlines, with tons.
+Inspired by the props and layouts of different paintball arenas, this map has a mixture of long/short sightlines, wide/narrow pathways, and tall/small obstacles. With looping routes and loads of cover, Wooded encourages close-quarters combat. And because it's located within a desolate forest, the map should evoke a feeling of isolation in the players, leaving them solely focused on defeating their opponents.
